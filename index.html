@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sadok Ben Sedrine - Développeur Frontend</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap");
+      body {
+        font-family: "Inter", sans-serif;
+        background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 20px;
+      }
+      .card-hover {
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+      }
+      .card-hover:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1),
+          0 10px 10px -5px rgba(0, 0, 0, 0.04);
+      }
+    </style>
+  </head>
+  <body class="bg-gray-100">
+    <div
+      class="max-w-4xl mx-auto bg-white rounded-xl shadow-lg overflow-hidden card-hover"
+    >
+      <div class="p-8 md:p-12">
+        <div class="text-center">
+          <!-- Avatar de profil -->
+          <div class="flex justify-center mb-6">
+            <div
+              class="w-32 h-32 bg-gradient-to-r from-blue-500 to-purple-600 rounded-full flex items-center justify-center shadow-lg"
+            >
+              <span class="text-white text-5xl font-bold">SBS</span>
+            </div>
+          </div>
+
+          <!-- Nom et titre -->
+          <h1 class="text-4xl md:text-5xl font-bold text-gray-800 mb-2">
+            Sadok Ben Sedrine
+          </h1>
+          <h2 class="text-xl md:text-2xl text-blue-600 font-medium mb-6">
+            Développeur Frontend Passionné
+          </h2>
+
+          <!-- Description -->
+          <p
+            class="text-gray-600 text-lg max-w-2xl mx-auto mb-8 leading-relaxed"
+          >
+            Je suis passionné par la création d'interfaces web élégantes et
+            intuitives qui offrent une expérience utilisateur exceptionnelle.
+            Mon objectif est de transformer des idées complexes en solutions
+            numériques accessibles et esthétiques.
+          </p>
+
+          <!-- Bouton -->
+          <a
+            href="#"
+            class="inline-block bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 text-white font-semibold py-3 px-8 rounded-lg shadow-md transition-all duration-300 transform hover:-translate-y-1"
+          >
+            <i class="fas fa-folder-open mr-2"></i>View My Projects
+          </a>
+        </div>
+
+        <!-- Section des compétences -->
+        <div class="mt-12 pt-8 border-t border-gray-200">
+          <h3 class="text-center text-xl font-semibold text-gray-700 mb-6">
+            Compétences Techniques
+          </h3>
+          <div class="grid grid-cols-2 md:grid-cols-4 gap-4 text-center">
+            <div class="p-3 bg-blue-50 rounded-lg">
+              <i class="fab fa-html5 text-orange-500 text-2xl mb-2"></i>
+              <p class="text-sm font-medium">HTML/CSS</p>
+            </div>
+            <div class="p-3 bg-blue-50 rounded-lg">
+              <i class="fab fa-js-square text-yellow-500 text-2xl mb-2"></i>
+              <p class="text-sm font-medium">JavaScript</p>
+            </div>
+            <div class="p-3 bg-blue-50 rounded-lg">
+              <i class="fab fa-react text-blue-500 text-2xl mb-2"></i>
+              <p class="text-sm font-medium">React</p>
+            </div>
+            <div class="p-3 bg-blue-50 rounded-lg">
+              <i class="fab fa-css3-alt text-blue-600 text-2xl mb-2"></i>
+              <p class="text-sm font-medium">Tailwind</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Footer avec liens sociaux -->
+        <div class="mt-12 flex justify-center space-x-6">
+          <a
+            href="#"
+            class="text-gray-500 hover:text-blue-600 transition-colors duration-300"
+          >
+            <i class="fab fa-linkedin-in text-2xl"></i>
+          </a>
+          <a
+            href="#"
+            class="text-gray-500 hover:text-gray-900 transition-colors duration-300"
+          >
+            <i class="fab fa-github text-2xl"></i>
+          </a>
+          <a
+            href="#"
+            class="text-gray-500 hover:text-blue-500 transition-colors duration-300"
+          >
+            <i class="fab fa-twitter text-2xl"></i>
+          </a>
+          <a
+            href="#"
+            class="text-gray-500 hover:text-pink-600 transition-colors duration-300"
+          >
+            <i class="fab fa-dribbble text-2xl"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
